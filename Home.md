@@ -1,12 +1,17 @@
 # Welcome to the Unity3D Book Page Curl wiki!
-# Getting Started
+
 **The "Unity3D Book Page Curl" is a unity package that is used to create a book with page flip effect using unity3D native UI tools.**
 
 ![Unity3D Book Page Curl Screenshot](https://dl.dropboxusercontent.com/s/85w7gpkjqno4u3j/screanshot.png?dl=0)
 
-***
+
+## **Getting Started**
+
+_**Download the unity package from the [Releases](https://github.com/Dandarawy/Unity3DBookPageCurl/releases) section, or from unity [Asset Store](https://www.assetstore.unity3d.com/#!/content/55588)**_  
+
 
 ### Create your first book:
+* Import the unity package
 * Create a canvas and EventSystem objects if you don't have one (the easiest way to create them is by adding any UI object then you can delete it).
 * Drag a book prefab under the Canvas element
 * Resize the book on your scene and reposition the anchors as required.
