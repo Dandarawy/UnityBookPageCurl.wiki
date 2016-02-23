@@ -25,8 +25,21 @@ _**Download the unity package from the [Releases](https://github.com/Dandarawy/U
 * RUN and enjoy the page curl effect!
 
 ### Create Automatic Flipping Book:
-* After creating your book as mention above add a "Auto Flip" component on it.
+* After creating your book as mentioned above add an "Auto Flip" component on it.
 * Choose flipping direction( if you choose left to right make sure that the current page of the book component is equal to your page count "last page index + 1").
 * Uncheck the interactable check in the book component.
 * Specify the page flipping time parameters(Page Flip Time, Time Between Pages, Delay before Start flipping, Number of Animation frames for each page flip).
 * Check "Auto Start Flip" if you want the book to start flipping automatically, or uncheck it and call the `StartFlipping()` function in your code.
+
+###Control Flipping Manually:
+**This section will explore how to create a scene like the “Example_2_Controled Flipping” scene.**
+* To be able to let the user control page flipping using some buttons, create your book, add an "Auto Flip" component on it and configured them as mentioned above.
+* Uncheck the “interactable” of the book and "Auto Start Flip" of the “Auto Flip” components.
+* Add previous and next buttons to your scene (check Example_2_Controled Flipping scene if you have any issues setting them correctly). 
+* Add a new slot on each button OnClick list by clicking the (+) sign,  assign the Book as the game object then select the “AutoFlip -> FlipRightPage” for the next button and “Auto Flip -> Flip Left Page” to the previous button.
+
+<p align="center">
+  <img src="https://dl.dropboxusercontent.com/s/xy6f6ujfda6mgvv/OnClick.png?dl=0" alt="Button OnClick event">
+</p>
+
+* If you need to flip the page from code (based on a custom action) you can call the `FlipLeftPage()` or `FlipRightPage()`.
